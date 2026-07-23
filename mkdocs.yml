@@ -1,0 +1,107 @@
+site_name: Frameworks MVC — Manual del Curso
+site_description: Manual del curso Frameworks MVC (Tecnología en Desarrollo de Software) — Spring Boot, Spring MVC, Thymeleaf, Spring Data JPA y Spring Security.
+site_author: Programa de Tecnología en Desarrollo de Software
+copyright: Material de uso académico — Asignatura Frameworks MVC
+
+theme:
+  name: material
+  language: es
+  icon:
+    logo: material/hexagon-multiple-outline
+    repo: fontawesome/brands/github
+  favicon: assets/favicon.png
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: green
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Cambiar a modo oscuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: green
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Cambiar a modo claro
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - navigation.footer
+    - navigation.instant
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - toc.integrate
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - footnotes
+  - tables
+  - def_list
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - toc:
+      permalink: true
+      title: En esta página
+
+plugins:
+  - search
+  - mermaid2
+
+extra:
+  social:
+    - icon: fontawesome/brands/java
+      link: https://spring.io
+
+nav:
+  - Inicio: index.md
+  - Unidad 1 · Fundamentos:
+      - unidad-1/index.md
+      - Arquitectura monolítica: unidad-1/01-arquitectura-monolitica.md
+      - Patrón MVC en Spring: unidad-1/02-patron-mvc-spring.md
+      - Gestión de dependencias (Maven): unidad-1/03-gestion-dependencias.md
+      - Enrutamiento y URLs: unidad-1/04-enrutamiento-urls.md
+      - Plantillas con Thymeleaf: unidad-1/05-thymeleaf-plantillas.md
+      - Acceso a datos (intro a JPA): unidad-1/06-acceso-datos-jpa-intro.md
+      - Estructura del proyecto: unidad-1/07-estructura-proyecto.md
+      - Frontend + backend integrados: unidad-1/08-integracion-frontend-backend.md
+      - "@Controller vs @RestController": unidad-1/09-controller-vs-restcontroller.md
+      - "📦 Entregable 1 — Entorno de desarrollo": unidad-1/entregable-1-entorno.md
+      - "📦 Entregable 2 — Proyecto básico Spring + Thymeleaf": unidad-1/entregable-2-proyecto-basico.md
+  - Unidad 2 · Aplicación Monolítica MVC:
+      - unidad-2/index.md
+      - API RESTful con Spring: unidad-2/01-api-restful-spring.md
+      - Inyección de dependencias e IoC: unidad-2/02-inyeccion-dependencias.md
+      - Anotaciones y estereotipos: unidad-2/03-anotaciones-estereotipos.md
+      - Construcción y prueba de servicios: unidad-2/04-pruebas-servicios.md
+      - Documentación con Swagger/OpenAPI: unidad-2/05-swagger-openapi.md
+      - Thymeleaf avanzado: unidad-2/06-thymeleaf-avanzado.md
+      - ORM con Spring Data JPA: unidad-2/07-orm-spring-data-jpa.md
+      - "🔐 Seguridad con Spring Security": unidad-2/seguridad-spring-security.md
+      - "📦 Entregable 3 — API con Swagger/OpenAPI": unidad-2/entregable-3-swagger.md
+      - "📦 Entregable 4 — API con autenticación y roles": unidad-2/entregable-4-seguridad.md
+  - Proyecto Integrador: proyecto-integrador.md
+  - Recursos y glosario: recursos.md
