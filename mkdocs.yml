@@ -9,7 +9,6 @@ theme:
   icon:
     logo: material/hexagon-multiple-outline
     repo: fontawesome/brands/github
-  favicon: assets/favicon.png
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
